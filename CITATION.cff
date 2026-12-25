@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and cite the source review and, for the multi-centre demonstration, the UCI Heart Disease dataset."
+title: "extgap: estimate, pool and plan internal-to-external performance gaps of clinical AI models"
+abstract: "Python library and open analyses for internal-to-external validation gaps: absolute, relative and logit gaps with intervals (proportions, AUROC, per-case means, clustered bootstrap), random-effects pooling and meta-regression, external test-set planning, and simulations of the gaps that test-set model selection and publication selection create with no distribution shift, using dataset sizes reported by Zhu et al. (BMC Med Inform Decis Mak 2026); demonstrated on the four-centre UCI Heart Disease data. Research and education use only."
+type: software
+authors:
+  - family-names: "Boustani Hezarani"
+    given-names: "Hossein"
+    orcid: "https://orcid.org/0009-0007-8481-0498"
+    affiliation: "Decadentry"
+version: "1.0.0"
+date-released: "2026-12-25"
+license: MIT
+repository-code: "https://github.com/Decadentry/extgap"
+keywords:
+  - external validation
+  - generalisability
+  - dental AI
+  - meta-analysis
+  - sample size
+  - selection bias
+references:
+  - type: article
+    title: "Transformer-based models in dentistry: a systematic review"
+    authors:
+      - family-names: "Zhu"
+        given-names: "Xuhan"
+      - family-names: "Zhou"
+        given-names: "Mingwei"
+      - family-names: "Shimogishi"
+        given-names: "Masahiro"
+      - family-names: "Marukawa"
+        given-names: "Eriko"
+      - family-names: "Zhu"
+        given-names: "Xin"
+    journal: "BMC Medical Informatics and Decision Making"
+    volume: 26
+    year: 2026
+    doi: "10.1186/s12911-026-03627-6"
+  - type: data
+    title: "Heart Disease"
+    authors:
+      - family-names: "Janosi"
+        given-names: "Andras"
+      - family-names: "Steinbrunn"
+        given-names: "William"
+      - family-names: "Pfisterer"
+        given-names: "Matthias"
+      - family-names: "Detrano"
+        given-names: "Robert"
+    publisher:
+      name: "UCI Machine Learning Repository"
+    year: 1989
+    doi: "10.24432/C52P4X"

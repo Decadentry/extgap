@@ -1,0 +1,14 @@
+{
+  "title": "extgap: estimate, pool and plan internal-to-external performance gaps of clinical AI models",
+  "upload_type": "software",
+  "description": "Python library and open analyses for internal-to-external validation gaps of clinical AI models: absolute gap, relative drop and logit gap with intervals (proportions, AUROC, per-case means, patient-clustered bootstrap), random-effects pooling with HKSJ and prediction intervals, meta-regression, external test-set planning, and simulated literatures showing the gaps that test-set model selection and publication selection create with no distribution shift, with dataset sizes matched to those reported by Zhu et al., BMC Med Inform Decis Mak 2026 (Transformer-based models in dentistry). Demonstrated on the four-centre UCI Heart Disease data (CC BY 4.0, downloaded by script). Research and education use only; not a medical device.",
+  "creators": [
+    {"name": "Boustani Hezarani, Hossein", "affiliation": "Decadentry", "orcid": "0009-0007-8481-0498"}
+  ],
+  "keywords": ["external validation", "generalisability", "dental AI", "meta-analysis", "sample size", "selection bias", "medical AI"],
+  "license": "MIT",
+  "related_identifiers": [
+    {"identifier": "10.1186/s12911-026-03627-6", "relation": "references", "resource_type": "publication-article"},
+    {"identifier": "10.24432/C52P4X", "relation": "references", "resource_type": "dataset"}
+  ]
+}

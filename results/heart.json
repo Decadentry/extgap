@@ -1,0 +1,329 @@
+{
+  "centres": {
+    "cleveland": {
+      "n": 303,
+      "prevalence": 0.459,
+      "missing_chol": 0.0
+    },
+    "hungarian": {
+      "n": 294,
+      "prevalence": 0.361,
+      "missing_chol": 0.078
+    },
+    "switzerland": {
+      "n": 123,
+      "prevalence": 0.935,
+      "missing_chol": 1.0
+    },
+    "va": {
+      "n": 200,
+      "prevalence": 0.745,
+      "missing_chol": 0.28
+    }
+  },
+  "E3_cleveland_fixed_split": {
+    "logistic": {
+      "internal": {
+        "auroc": 0.8965014577259475,
+        "accuracy": 0.8241758241758241,
+        "cal_in_large": -0.008396848203766849,
+        "n": 91
+      },
+      "hungarian": {
+        "auroc": 0.8714371738257728,
+        "auroc_gap": 0.025064283900174678,
+        "auroc_gap_ci": [
+          -0.0544072818634636,
+          0.10111945403608483
+        ],
+        "auroc_rel_drop_pct": 2.795788415531675,
+        "accuracy": 0.8027210884353742,
+        "accuracy_gap": 0.02145473574044998,
+        "accuracy_gap_ci": [
+          -0.07327969649398214,
+          0.11119832548403974
+        ],
+        "cal_in_large": -0.06804213304729756,
+        "n": 294
+      },
+      "va": {
+        "auroc": 0.734570338202395,
+        "auroc_gap": 0.16193111952355244,
+        "auroc_gap_ci": [
+          0.06433436634678771,
+          0.2621664232862817
+        ],
+        "auroc_rel_drop_pct": 18.062560649293815,
+        "accuracy": 0.74,
+        "accuracy_gap": 0.08417582417582414,
+        "accuracy_gap_ci": [
+          -0.01774725274725275,
+          0.17609890109890114
+        ],
+        "cal_in_large": 0.03754296636579535,
+        "n": 200
+      },
+      "switzerland": {
+        "auroc": 0.7619565217391304,
+        "auroc_gap": 0.13454493598681705,
+        "auroc_gap_ci": [
+          -0.030938398695966356,
+          0.2996317659255584
+        ],
+        "auroc_rel_drop_pct": 15.007776599505117,
+        "accuracy": 0.7398373983739838,
+        "accuracy_gap": 0.08433842580184037,
+        "accuracy_gap_ci": [
+          -0.022306352184400916,
+          0.19047619047619047
+        ],
+        "cal_in_large": 0.24686567063717024,
+        "n": 123
+      }
+    },
+    "random_forest": {
+      "internal": {
+        "auroc": 0.8695335276967929,
+        "accuracy": 0.7692307692307693,
+        "cal_in_large": 0.012087912087912156,
+        "n": 91
+      },
+      "hungarian": {
+        "auroc": 0.8790646326776395,
+        "auroc_gap": -0.009531104980846528,
+        "auroc_gap_ci": [
+          -0.09274920224026224,
+          0.06852080776166405
+        ],
+        "auroc_rel_drop_pct": -1.0961170187528513,
+        "accuracy": 0.826530612244898,
+        "accuracy_gap": -0.057299843014128715,
+        "accuracy_gap_ci": [
+          -0.15228937728937728,
+          0.03664965986394545
+        ],
+        "cal_in_large": -0.05581632653061225,
+        "n": 294
+      },
+      "va": {
+        "auroc": 0.7206869324911174,
+        "auroc_gap": 0.14884659520567556,
+        "auroc_gap_ci": [
+          0.04567006037339368,
+          0.251031250020605
+        ],
+        "auroc_rel_drop_pct": 17.117982281826226,
+        "accuracy": 0.72,
+        "accuracy_gap": 0.0492307692307693,
+        "accuracy_gap_ci": [
+          -0.05071428571428571,
+          0.15516483516483515
+        ],
+        "cal_in_large": 0.1413500000000001,
+        "n": 200
+      },
+      "switzerland": {
+        "auroc": 0.8059782608695651,
+        "auroc_gap": 0.06355526682722779,
+        "auroc_gap_ci": [
+          -0.11025008409730164,
+          0.28031699318136444
+        ],
+        "auroc_rel_drop_pct": 7.309122052552941,
+        "accuracy": 0.6097560975609756,
+        "accuracy_gap": 0.15947467166979368,
+        "accuracy_gap_ci": [
+          0.04476011793084966,
+          0.2794603770213526
+        ],
+        "cal_in_large": 0.3801626016260161,
+        "n": 123
+      }
+    }
+  },
+  "E4_pairs": {
+    "pairs": [
+      {
+        "train": "cleveland",
+        "test": "hungarian",
+        "auroc_internal_mean50": 0.8773760932944604,
+        "auroc_external_mean50": 0.8761912886391008,
+        "gap": 0.0011848046553596392,
+        "logit_gap": 0.010967030111379561,
+        "logit_se_single_split": 0.4150510954134172
+      },
+      {
+        "train": "cleveland",
+        "test": "switzerland",
+        "auroc_internal_mean50": 0.8773760932944604,
+        "auroc_external_mean50": 0.7485869565217392,
+        "gap": 0.1287891367727212,
+        "logit_gap": 0.8767235457429168,
+        "logit_se_single_split": 0.5304843178957648
+      },
+      {
+        "train": "cleveland",
+        "test": "va",
+        "auroc_internal_mean50": 0.8773760932944604,
+        "auroc_external_mean50": 0.7358389261744965,
+        "gap": 0.1415371671199639,
+        "logit_gap": 0.9433615398056445,
+        "logit_se_single_split": 0.4025177358693498
+      },
+      {
+        "train": "hungarian",
+        "test": "cleveland",
+        "auroc_internal_mean50": 0.8940736607142857,
+        "auroc_external_mean50": 0.830990524653448,
+        "gap": 0.06308313606083771,
+        "logit_gap": 0.5403806142073702,
+        "logit_se_single_split": 0.45388800657866496
+      },
+      {
+        "train": "hungarian",
+        "test": "switzerland",
+        "auroc_internal_mean50": 0.8940736607142857,
+        "auroc_external_mean50": 0.7625869565217391,
+        "gap": 0.1314867041925466,
+        "logit_gap": 0.966129106553959,
+        "logit_se_single_split": 0.5760770278353867
+      },
+      {
+        "train": "hungarian",
+        "test": "va",
+        "auroc_internal_mean50": 0.8940736607142857,
+        "auroc_external_mean50": 0.7250796157389129,
+        "gap": 0.16899404497537285,
+        "logit_gap": 1.1632443064989766,
+        "logit_se_single_split": 0.4603982782023433
+      },
+      {
+        "train": "va",
+        "test": "cleveland",
+        "auroc_internal_mean50": 0.683437037037037,
+        "auroc_external_mean50": 0.8195350061414284,
+        "gap": -0.13609796910439143,
+        "logit_gap": -0.7435879180560657,
+        "logit_se_single_split": 0.3828081924045009
+      },
+      {
+        "train": "va",
+        "test": "hungarian",
+        "auroc_internal_mean50": 0.683437037037037,
+        "auroc_external_mean50": 0.8830630268968285,
+        "gap": -0.19962598985979152,
+        "logit_gap": -1.2521491014142163,
+        "logit_se_single_split": 0.40823398612495515
+      },
+      {
+        "train": "va",
+        "test": "switzerland",
+        "auroc_internal_mean50": 0.683437037037037,
+        "auroc_external_mean50": 0.6573695652173913,
+        "gap": 0.026067471819645638,
+        "logit_gap": 0.11801842876795698,
+        "logit_se_single_split": 0.5261478623082083
+      }
+    ],
+    "pooled_logit_gap_REML_HKSJ": {
+      "k": 9,
+      "mu": 0.2588205374264821,
+      "se": 0.2891195868841617,
+      "ci": [
+        -0.40789042549691484,
+        0.925531500349879
+      ],
+      "tau2": 0.539744335813843,
+      "i2": 0.73926424408588,
+      "q": 30.682404766283774,
+      "q_p": 0.00016001102278533828,
+      "pi": [
+        -1.608086581401825,
+        2.125727656254789
+      ],
+      "method": "REML+HKSJ"
+    },
+    "note": "pairs share training and test centres, so they are not independent; pooling is illustrative"
+  },
+  "E5_learning_curve": [
+    {
+      "n_train": 30,
+      "reps": 200,
+      "auroc_internal_mean": 0.8158454810495627,
+      "auroc_external_mean": 0.7667841021498951,
+      "gap_mean": 0.04906137889966748,
+      "gap_sd": 0.050928215516273544,
+      "rel_drop_pct_median": 5.761997915381584,
+      "share_gap_positive": 0.835
+    },
+    {
+      "n_train": 60,
+      "reps": 200,
+      "auroc_internal_mean": 0.8395553935860058,
+      "auroc_external_mean": 0.7859957500178694,
+      "gap_mean": 0.05355964356813651,
+      "gap_sd": 0.038590678877815254,
+      "rel_drop_pct_median": 6.37167704187801,
+      "share_gap_positive": 0.905
+    },
+    {
+      "n_train": 100,
+      "reps": 200,
+      "auroc_internal_mean": 0.8525874635568513,
+      "auroc_external_mean": 0.7969433519361635,
+      "gap_mean": 0.0556441116206878,
+      "gap_sd": 0.036153165964518515,
+      "rel_drop_pct_median": 6.723964431712886,
+      "share_gap_positive": 0.925
+    },
+    {
+      "n_train": 150,
+      "reps": 200,
+      "auroc_internal_mean": 0.8640694849368319,
+      "auroc_external_mean": 0.8031436607931468,
+      "gap_mean": 0.060925824143685185,
+      "gap_sd": 0.03485103771516812,
+      "rel_drop_pct_median": 7.070209491264256,
+      "share_gap_positive": 0.97
+    },
+    {
+      "n_train": 212,
+      "reps": 200,
+      "auroc_internal_mean": 0.8719193391642373,
+      "auroc_external_mean": 0.8073510934435688,
+      "gap_mean": 0.06456824572066827,
+      "gap_sd": 0.03173216013953543,
+      "rel_drop_pct_median": 7.3182041235214825,
+      "share_gap_positive": 0.98
+    }
+  ],
+  "E6_test_set_selection": [
+    {
+      "n_test": 30,
+      "reps": 100,
+      "k_configs": 20,
+      "selected_internal": 0.9097767857142857,
+      "selected_external": 0.8114156956951857,
+      "selected_gap": 0.09836109001910007,
+      "average_config_internal": 0.8868337053571429,
+      "average_config_external": 0.8111891536823986,
+      "average_config_gap": 0.07564455167474422,
+      "optimism_of_selected_internal": 0.02294308035714286,
+      "best_possible_external": 0.8183026969203887
+    },
+    {
+      "n_test": 91,
+      "reps": 100,
+      "k_configs": 20,
+      "selected_internal": 0.8853862973760931,
+      "selected_external": 0.8106695705242913,
+      "selected_gap": 0.07471672685180182,
+      "average_config_internal": 0.869884961127308,
+      "average_config_external": 0.8096839015375736,
+      "average_config_gap": 0.060201059589734346,
+      "optimism_of_selected_internal": 0.01550133624878523,
+      "best_possible_external": 0.8170497544284836
+    }
+  ],
+  "runtime_s": 502.1
+}

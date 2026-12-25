@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "extgap"
+version = "1.0.0"
+description = "Estimate, pool and plan internal-to-external performance gaps of clinical AI models, with no-shift selection simulations"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Hossein Boustani Hezarani"}]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23", "pandas>=1.5", "scipy>=1.9"]
+keywords = ["external validation", "generalisability", "dental AI", "meta-analysis", "sample size", "winner's curse", "transformers"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.4,<0.17", "scikit-learn>=1.2", "statsmodels>=0.14"]
+experiments = ["matplotlib>=3.6", "scikit-learn>=1.2"]
+
+[project.scripts]
+extgap = "extgap.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 180
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
