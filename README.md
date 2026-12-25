@@ -1,7 +1,7 @@
 # extgap
 
 [![tests](https://github.com/Decadentry/extgap/actions/workflows/tests.yml/badge.svg)](https://github.com/Decadentry/extgap/actions/workflows/tests.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25639619.svg)](https://doi.org/10.5281/zenodo.25639619)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue)
 
@@ -175,7 +175,13 @@ Repository, [doi:10.24432/C52P4X](https://doi.org/10.24432/C52P4X), CC BY 4.0. D
 
 ## How to cite
 
-Please cite the software (see `CITATION.cff`; DOI on Zenodo) and the source paper:
+Please cite the software and the source review:
+
+Boustani Hezarani H. extgap: estimate, pool and plan internal-to-external performance gaps of
+clinical AI models (version 1.0.0). Zenodo; 2026. doi:[10.5281/zenodo.25639619](https://doi.org/10.5281/zenodo.25639619)
+(all versions: [10.5281/zenodo.25639618](https://doi.org/10.5281/zenodo.25639618)).
+Technical note: doi:[10.5281/zenodo.25639665](https://doi.org/10.5281/zenodo.25639665).
+
 
 Zhu X, Zhou M, Shimogishi M, Marukawa E, Zhu X. Transformer-based models in dentistry: a systematic
 review. BMC Med Inform Decis Mak. 2026;26. doi:10.1186/s12911-026-03627-6
